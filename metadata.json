@@ -1,0 +1,5 @@
+{
+  "name": "UniCard Generator",
+  "description": "A dynamic tool to generate and customize English versions of university student ID cards using Gemini for profile generation.",
+  "requestFramePermissions": []
+}
